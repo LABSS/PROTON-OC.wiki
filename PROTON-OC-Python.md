@@ -1,8 +1,7 @@
-# PyPROTON-OC
+# PROTON-OC Python
 
 ------
 
-PyPROTON-OC in the Python version of POTON-OC.
 
 ## 1. General implementation
 
