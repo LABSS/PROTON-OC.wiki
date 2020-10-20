@@ -11,4 +11,5 @@
 
 3. [Differences between the NetLogo and Python versions](https://github.com/LABSS/PROTON-OC/wiki/Differences-between-the-NetLogo-and-MESA-versions)
 1. [Social Proximity](http://labss.istc.cnr.it/marios-blog/social-proximity)
+1. [NetLogo to Mesa translation hints](https://github.com/LABSS/NetLogo2Mesa)
 
